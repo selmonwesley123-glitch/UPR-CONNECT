@@ -2,6 +2,8 @@
 ## App Description
 UPR Connect se yon aplikasyon mobil ki fèt pou rasanble tout etidyan, pwofesè ak administrasyon Inivèsite Piblik ki nan Rejyon yo (UPR) sou yon sèl platfòm. Aplikasyon an vize fasilite kominikasyon, pataj enfòmasyon akademik, aksè a resous, epi amelyore eksperyans etidyan an andedan inivèsite a. Objektif la se kreye yon espas dijital modèn kote edikasyon tounen pi aksesib, pi transparan, epi pi kolektif
 
+<br>
+<img src="https://github.com/selmonwesley123-glitch/UPR-CONNECT/blob/main/UPR_CONNECT.gif" width=200> <br>
 ### Must Have
 - Etidyan an dwe kapab kreye yon kont ak idantifikasyon inivèsite li.
 
